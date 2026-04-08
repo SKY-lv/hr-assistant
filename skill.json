@@ -1,0 +1,10 @@
+{
+  "name": "hr-assistant",
+  "version": "1.0.0",
+  "description": "HR Assistant - Resume screening, interview scheduling, onboarding",
+  "author": "SKY-lv",
+  "license": "MIT",
+  "keywords": ["hr", "recruitment", "resume", "ai-agent", "openclaw"],
+  "repository": "https://github.com/SKY-lv/hr-assistant",
+  "main": "SKILL.md"
+}
